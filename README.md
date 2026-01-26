@@ -26,3 +26,13 @@ Suspicious IPs detected:
 - Security monitoring
 - SOC Level 1 fundamentals
 
+
+
+
+
+## Alert Report
+
+The alert_report.py script uses the results of the log analysis to generate
+a CSV report containing detected alerts.
+
+This script is intended to be run after log_analyzer.py.
